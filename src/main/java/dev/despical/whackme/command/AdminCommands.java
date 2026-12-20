@@ -26,7 +26,7 @@ public final class AdminCommands extends CommandCategory {
     public void mainCommand(Arguments arguments) {
         if (arguments.isArgumentsEmpty()) {
             arguments.sendRawMessage("<#00aaaa>This server is running <#55ffff>Whack Me v%version% <#00aaaa>by <#55ffff>Despical<#00aaaa>.",
-                Var.of("%version%", plugin.getDescription().getVersion()));
+                Var.of("%version%", plugin.getPluginMeta().getVersion()));
 
             if (arguments.hasPermission("whackme.admin.help")) {
                 arguments.sendRawMessage("<#00aaaa>Commands: <#55ffff>/%label% help",
