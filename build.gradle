@@ -13,7 +13,7 @@ java {
 }
 
 dependencies {
-    compileOnly 'io.papermc.paper:paper-api:26.4.1.build.78-alpha'
+    compileOnly 'io.papermc.paper:paper-api:26.4.1.build.80-alpha'
     compileOnly 'me.clip:placeholderapi:2.12.3'
     compileOnly 'org.projectlombok:lombok:1.18.48'
     compileOnly 'com.github.koca2000:NoteBlockAPI:1.7.0'
